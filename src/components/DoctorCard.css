@@ -1,0 +1,36 @@
+.doctor-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.dc-avatar {
+  font-size: 3.5rem;
+  width: 80px;
+  height: 80px;
+  background: var(--sky);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dc-name { font-family: var(--font-body); font-size: .98rem; font-weight: 700; color: var(--grey-800); }
+.dc-specialty { font-size: .82rem; color: var(--cobalt); font-weight: 600; }
+
+.dc-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: .78rem;
+  color: var(--grey-600);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.dc-status { align-self: center; }
+
+.dc-actions { display: flex; gap: 8px; width: 100%; justify-content: center; }

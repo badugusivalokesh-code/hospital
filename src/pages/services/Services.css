@@ -1,0 +1,37 @@
+.services-detail-grid { display: flex; flex-direction: column; gap: 24px; }
+
+.svc-list-card {
+  display: flex;
+  gap: 28px;
+  padding: 32px;
+  align-items: flex-start;
+  text-decoration: none;
+  color: inherit;
+}
+
+.svc-list-icon {
+  font-size: 2.5rem;
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.svc-list-body { flex: 1; }
+.svc-list-body h3 { font-family: var(--font-body); font-size: 1.2rem; font-weight: 700; margin-bottom: 4px; }
+.svc-list-tag { font-size: .82rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; margin-bottom: 10px; }
+.svc-list-desc { color: var(--grey-600); font-size: .9rem; line-height: 1.7; margin-bottom: 14px; }
+
+.svc-features { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.svc-features li { font-size: .82rem; font-weight: 500; color: var(--grey-600); }
+
+.breadcrumb-bar { background: var(--white); border-bottom: 1px solid var(--grey-200); }
+.breadcrumb-inner { padding: 14px 24px; font-size: .85rem; }
+.breadcrumb-inner a { color: var(--cobalt); font-weight: 600; }
+
+@media (max-width: 600px) {
+  .svc-list-card { flex-direction: column; gap: 16px; }
+}

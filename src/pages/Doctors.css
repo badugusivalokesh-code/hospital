@@ -1,0 +1,33 @@
+.doctors-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 24px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.doctors-filters .form-input,
+.doctors-filters .form-select {
+  flex: 1;
+  min-width: 180px;
+}
+
+.avail-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: .88rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  color: var(--grey-600);
+}
+
+.result-count { font-size: .88rem; color: var(--grey-600); margin-bottom: 24px; }
+
+.doctors-grid-page {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}

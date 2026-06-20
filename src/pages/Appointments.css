@@ -1,0 +1,30 @@
+.appt-tabs { display: flex; gap: 4px; margin-bottom: 28px; background: var(--grey-100); padding: 4px; border-radius: var(--radius-sm); }
+
+.tab-btn {
+  flex: 1;
+  padding: 10px 20px;
+  border: none;
+  background: transparent;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: .88rem;
+  font-weight: 600;
+  color: var(--grey-600);
+  cursor: pointer;
+  transition: all .2s;
+}
+.tab-btn.active { background: var(--white); color: var(--cobalt); box-shadow: var(--shadow-sm); }
+
+.appt-form-wrap { padding: 36px; }
+
+.appt-form { display: flex; flex-direction: column; gap: 20px; }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+.form-actions { display: flex; gap: 12px; justify-content: flex-end; padding-top: 8px; }
+
+@media (max-width: 600px) {
+  .form-row { grid-template-columns: 1fr; }
+  .form-actions { flex-direction: column; }
+  .form-actions .btn { width: 100%; justify-content: center; }
+}

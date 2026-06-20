@@ -1,0 +1,108 @@
+/* Mission */
+.about-mission-grid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 60px;
+  align-items: center;
+}
+.about-mission-text h2 { font-size: clamp(2rem, 3.5vw, 2.8rem); margin: 12px 0 16px; }
+.about-mission-text p { color: var(--grey-600); line-height: 1.8; }
+
+.about-img-card {
+  background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+  border-radius: var(--radius-lg);
+  padding: 48px 32px;
+  text-align: center;
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.about-img-icon { font-size: 5rem; }
+.about-img-card h3 { font-family: var(--font-body); font-size: 1.3rem; font-weight: 700; }
+.about-img-card p  { color: rgba(255,255,255,.6); }
+.about-badges { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
+
+/* Stats */
+.about-stats-section { background: linear-gradient(135deg, var(--cobalt), #0e3a9e); }
+.about-stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.about-stat-card {
+  text-align: center;
+  padding: 32px 16px;
+  color: var(--white);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .6s var(--ease), transform .6s var(--ease);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.about-stat-card.visible { opacity: 1; transform: translateY(0); }
+.about-stat-value { font-family: var(--font-display); font-size: 3rem; }
+.about-stat-label { font-size: .82rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; opacity: .8; }
+
+/* Values */
+.values-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+.value-card { padding: 32px 24px; text-align: center; }
+.value-icon { font-size: 2.5rem; margin-bottom: 12px; }
+.value-card h3 { font-family: var(--font-body); font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
+.value-card p  { font-size: .88rem; color: var(--grey-600); line-height: 1.7; }
+
+/* Timeline */
+.timeline { position: relative; max-width: 800px; margin: 0 auto; }
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0; bottom: 0;
+  width: 2px;
+  background: var(--grey-200);
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  display: flex;
+  width: 50%;
+  padding: 0 40px 32px;
+  position: relative;
+}
+.timeline-item.left  { left: 0; justify-content: flex-end; }
+.timeline-item.right { left: 50%; justify-content: flex-start; }
+
+.timeline-dot {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: var(--cobalt);
+  border-radius: 50%;
+  top: 6px;
+  border: 3px solid var(--white);
+  box-shadow: 0 0 0 2px var(--cobalt);
+}
+.timeline-item.left  .timeline-dot { right: -7px; }
+.timeline-item.right .timeline-dot { left:  -7px; }
+
+.timeline-card { padding: 20px; max-width: 320px; }
+.timeline-year { display: block; font-family: var(--font-display); font-size: 1.4rem; color: var(--cobalt); margin-bottom: 6px; }
+.timeline-card p { font-size: .88rem; color: var(--grey-600); line-height: 1.7; }
+
+/* Team */
+.team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+.team-card { padding: 32px 20px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.team-avatar { font-size: 3.5rem; width: 80px; height: 80px; background: var(--sky); border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.team-card h3 { font-family: var(--font-body); font-size: .95rem; font-weight: 700; }
+.team-role { font-size: .82rem; color: var(--cobalt); font-weight: 600; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-mission-grid { grid-template-columns: 1fr; }
+  .about-stats-grid { grid-template-columns: 1fr 1fr; }
+  .timeline::before { left: 16px; }
+  .timeline-item { width: 100%; left: 0 !important; padding-left: 48px; padding-right: 0; justify-content: flex-start; }
+  .timeline-dot { left: 9px !important; right: auto !important; }
+}
+@media (max-width: 560px) {
+  .about-stats-grid { grid-template-columns: 1fr 1fr; }
+}
